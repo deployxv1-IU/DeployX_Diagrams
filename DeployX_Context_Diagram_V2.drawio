@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="ctx" name="Context Diagram">
+    <mxGraphModel dx="1500" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Figure 1: DeployX V1 Context Diagram&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="350" y="24" width="800" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" value="&lt;b style=&quot;font-size:20px&quot;&gt;0.0 — DeployX V1&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Cloud Deployment and&lt;br&gt;Operations Platform&lt;/font&gt;" style="rounded=1;arcSize=4;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="570" y="100" width="360" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="&lt;b&gt;Platform User&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;(External Actor)&lt;/font&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="130" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="&lt;b&gt;Platform Administrator&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;(External Actor)&lt;/font&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="325" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="google" value="&lt;b&gt;Google OAuth&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;(External System)&lt;/font&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="520" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gh" value="&lt;b&gt;GitHub / GitHub App&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;(External System)&lt;/font&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="130" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="aws" value="&lt;b&gt;AWS Services&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;(External System)&lt;/font&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="325" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="notify" value="&lt;b&gt;SES / SNS&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;(External System)&lt;/font&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="520" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="Sign-in, project &amp;amp;&lt;br&gt;operation requests" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=1;exitY=0.25000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.09821429;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="user" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="Results, status, costs&lt;br&gt;&amp;amp; notifications" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=0;exitY=0.18750000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75000000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sys" target="user">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="Sign-in, top-ups&lt;br&gt;&amp;amp; corrections" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=1;exitY=0.25000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.44642857;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="admin" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="Session &amp;amp; financial&lt;br&gt;outcomes" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=0;exitY=0.53571429;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75000000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sys" target="admin">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="Verified OAuth identity" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=1;exitY=0.75000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.88392857;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="google" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="OAuth request" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=0;exitY=0.79464286;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25000000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sys" target="google">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="Identity, repository&lt;br&gt;&amp;amp; source data" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=0;exitY=0.75000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.18750000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="gh" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="OAuth &amp;amp; repository&lt;br&gt;requests" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=1;exitY=0.09821429;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25000000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sys" target="gh">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="Cloud results, logs&lt;br&gt;&amp;amp; cost data" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=0;exitY=0.75000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.53571429;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="aws" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="Cloud &amp;amp; cost requests" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=1;exitY=0.44642857;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25000000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sys" target="aws">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="Delivery evidence" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=0;exitY=0.75000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.88392857;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="notify" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="Email &amp;amp; SNS messages" style="endArrow=block;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;labelBackgroundColor=none;exitX=1;exitY=0.79464286;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25000000;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="sys" target="notify">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="Scope: operation requests include analysis, deployments, lifecycle, databases, backups and budgets.&lt;br&gt;Optional advisory AI is omitted, as in SRS page 18." style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#555555;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="100" y="695" width="1300" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
